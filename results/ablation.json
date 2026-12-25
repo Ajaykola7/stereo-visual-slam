@@ -1,0 +1,212 @@
+{
+ "Tutorial pipeline (ORB matches + OpenCV PnP, frame to frame)": [
+  {
+   "drift_percent": 1.7628967818540782,
+   "rotation_deg_per_100m": 1.194925698056163,
+   "position_error_m": 3.32044929968976
+  },
+  {
+   "drift_percent": 1.9070024391481144,
+   "rotation_deg_per_100m": 1.1914817305466026,
+   "position_error_m": 3.629277364200599
+  },
+  {
+   "drift_percent": 1.7372918883041453,
+   "rotation_deg_per_100m": 1.0759711226520359,
+   "position_error_m": 3.156862373144385
+  },
+  {
+   "drift_percent": 1.8338616616495238,
+   "rotation_deg_per_100m": 1.1936752143141736,
+   "position_error_m": 3.390579736837822
+  },
+  {
+   "drift_percent": 1.766524025478439,
+   "rotation_deg_per_100m": 1.14575059526698,
+   "position_error_m": 3.1185522698671257
+  },
+  {
+   "drift_percent": 1.911776572583801,
+   "rotation_deg_per_100m": 1.2087953445122952,
+   "position_error_m": 3.5516273187719287
+  },
+  {
+   "drift_percent": 1.799093353133378,
+   "rotation_deg_per_100m": 1.1176226513628607,
+   "position_error_m": 3.2135975877122878
+  },
+  {
+   "drift_percent": 1.8301397862458577,
+   "rotation_deg_per_100m": 1.2116366570628536,
+   "position_error_m": 3.4839088587719576
+  }
+ ],
+ "Optical-flow tracking against a map": [
+  {
+   "drift_percent": 1.3204374269499533,
+   "rotation_deg_per_100m": 0.7455747124972494,
+   "position_error_m": 2.2838425062697434
+  },
+  {
+   "drift_percent": 1.377122075898828,
+   "rotation_deg_per_100m": 0.7901033824944854,
+   "position_error_m": 2.457759423755823
+  },
+  {
+   "drift_percent": 1.3502858683564205,
+   "rotation_deg_per_100m": 0.785982377113519,
+   "position_error_m": 2.4824379626904434
+  },
+  {
+   "drift_percent": 1.417531613077301,
+   "rotation_deg_per_100m": 0.8268674047862713,
+   "position_error_m": 2.640424660602832
+  },
+  {
+   "drift_percent": 1.4519415633174386,
+   "rotation_deg_per_100m": 0.8223337007828465,
+   "position_error_m": 2.6191775159023067
+  },
+  {
+   "drift_percent": 1.3261263368112262,
+   "rotation_deg_per_100m": 0.7551841622877666,
+   "position_error_m": 2.288899489815865
+  },
+  {
+   "drift_percent": 1.4293697821809976,
+   "rotation_deg_per_100m": 0.7930216712309929,
+   "position_error_m": 2.584885122592135
+  },
+  {
+   "drift_percent": 1.3072364343111251,
+   "rotation_deg_per_100m": 0.7101744890278593,
+   "position_error_m": 2.226280633914089
+  }
+ ],
+ "+ bundle adjustment": [
+  {
+   "drift_percent": 1.0696050881257761,
+   "rotation_deg_per_100m": 0.5540825769941228,
+   "position_error_m": 1.7436732193289477
+  },
+  {
+   "drift_percent": 1.1087681361824502,
+   "rotation_deg_per_100m": 0.5984762876261033,
+   "position_error_m": 1.8879614685195938
+  },
+  {
+   "drift_percent": 1.0482046236037244,
+   "rotation_deg_per_100m": 0.5695430047510889,
+   "position_error_m": 1.6832851739124355
+  },
+  {
+   "drift_percent": 1.0980348070956656,
+   "rotation_deg_per_100m": 0.5891327077252885,
+   "position_error_m": 1.8398239924625972
+  },
+  {
+   "drift_percent": 1.0910874154723802,
+   "rotation_deg_per_100m": 0.5718216955843576,
+   "position_error_m": 1.840988316902685
+  },
+  {
+   "drift_percent": 1.089681370311826,
+   "rotation_deg_per_100m": 0.5687474380935165,
+   "position_error_m": 1.7626190788884821
+  },
+  {
+   "drift_percent": 1.0765749758122494,
+   "rotation_deg_per_100m": 0.5650189555230098,
+   "position_error_m": 1.7129543785268961
+  },
+  {
+   "drift_percent": 1.052408587182246,
+   "rotation_deg_per_100m": 0.546665823286417,
+   "position_error_m": 1.665429618608833
+  }
+ ],
+ "+ loop closure": [
+  {
+   "drift_percent": 0.5849157786793162,
+   "rotation_deg_per_100m": 0.3229124751789837,
+   "position_error_m": 0.5427741185184619
+  },
+  {
+   "drift_percent": 0.6009078638402019,
+   "rotation_deg_per_100m": 0.3209854665494462,
+   "position_error_m": 0.5669026995505979
+  },
+  {
+   "drift_percent": 0.6451391761920121,
+   "rotation_deg_per_100m": 0.3580997771862023,
+   "position_error_m": 0.6633543169664238
+  },
+  {
+   "drift_percent": 0.5955630719500009,
+   "rotation_deg_per_100m": 0.32204484032830594,
+   "position_error_m": 0.5493983962723075
+  },
+  {
+   "drift_percent": 0.6086630646396399,
+   "rotation_deg_per_100m": 0.3287978306529448,
+   "position_error_m": 0.5441308840047925
+  },
+  {
+   "drift_percent": 0.623273286770321,
+   "rotation_deg_per_100m": 0.32958777420609986,
+   "position_error_m": 0.5500030173389665
+  },
+  {
+   "drift_percent": 0.613348864893068,
+   "rotation_deg_per_100m": 0.3277167288859756,
+   "position_error_m": 0.5605058124702692
+  },
+  {
+   "drift_percent": 0.571821130997634,
+   "rotation_deg_per_100m": 0.31803154080418716,
+   "position_error_m": 0.5023561896877538
+  }
+ ],
+ "+ final adjustment of the whole drive (full system)": [
+  {
+   "drift_percent": 0.5256608911447158,
+   "rotation_deg_per_100m": 0.2972570374023254,
+   "position_error_m": 0.510617262046682
+  },
+  {
+   "drift_percent": 0.5795484152696688,
+   "rotation_deg_per_100m": 0.3129532838050019,
+   "position_error_m": 0.5922029321073565
+  },
+  {
+   "drift_percent": 0.7274383519889411,
+   "rotation_deg_per_100m": 0.4151367834779399,
+   "position_error_m": 0.8063543785155132
+  },
+  {
+   "drift_percent": 0.5452524605747013,
+   "rotation_deg_per_100m": 0.29476465535421004,
+   "position_error_m": 0.5194657099782837
+  },
+  {
+   "drift_percent": 0.5411021751148307,
+   "rotation_deg_per_100m": 0.28489348264842296,
+   "position_error_m": 0.49818472016518073
+  },
+  {
+   "drift_percent": 0.5828808569424291,
+   "rotation_deg_per_100m": 0.29803025005696804,
+   "position_error_m": 0.5645807040255575
+  },
+  {
+   "drift_percent": 0.5775420352421365,
+   "rotation_deg_per_100m": 0.32040016770659213,
+   "position_error_m": 0.5272123196767412
+  },
+  {
+   "drift_percent": 0.5449996585121456,
+   "rotation_deg_per_100m": 0.29350193058816804,
+   "position_error_m": 0.5313500584793402
+  }
+ ]
+}
