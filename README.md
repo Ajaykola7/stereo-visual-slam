@@ -83,7 +83,7 @@ stereo pair -> follow known points with optical flow -> pose against the map -> 
 
 - **One real sequence.** I had KITTI 07 only, and chose the settings while looking at it and at rendered streets. Expect somewhat worse numbers elsewhere.
 - **Not comparable with published systems.** Those are scored on many sequences, this on one. The point here is a complete system that is small enough to read.
-- **Not steadily real time.** On an Apple M3 Pro a frame took 45 ms on average, but frames with a new keyframe or loop took up to 0.3 s in the same thread. A C++ system would move that work to the background.
+- **Not steadily real time.** On a laptop a frame took 45 ms on average, but frames with a new keyframe or loop took up to 0.3 s in the same thread. A C++ system would move that work to the background.
 - **No moving-object handling** beyond the robust cost, no IMU, and rectified images are assumed.
 
 ## References
