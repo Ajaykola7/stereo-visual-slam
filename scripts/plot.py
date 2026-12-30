@@ -70,7 +70,7 @@ def main():
     bottom.spines[["top", "right"]].set_visible(False)
     bottom.legend(frameon=False, loc="upper center", ncol=2)
     pathlib.Path(arguments.target).parent.mkdir(parents=True, exist_ok=True)
-    figure.savefig(arguments.target, dpi=110, bbox_inches="tight")
+    figure.savefig(arguments.target, dpi=110, bbox_inches="tight", metadata={"Software": None})
 
 
 if __name__ == "__main__":
